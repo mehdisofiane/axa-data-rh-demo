@@ -1,16 +1,15 @@
-# Power Platform &amp; Data RH — Démo AXA Partners
+# OptimData Solutions — Power Platform &amp; Data RH
 
-Site web de démonstration **interactif** présentant cinq projets Power Platform au service d'une Direction Data RH : pitch, projets détaillés (avec captures), questions/réponses d'entretien et dossier technique.
+Site web de démonstration **interactif** présentant cinq projets Power Platform au service d'une Direction Data RH. Réalisé par **OptimData Solutions** — *« Make your data speaks. »*
 
-🔗 **Site en ligne :** `https://<votre-utilisateur>.github.io/axa-data-rh-demo/`
-*(remplacez `<votre-utilisateur>` par votre nom d'utilisateur GitHub après activation de Pages)*
+🔗 **Site en ligne :** https://mehdisofiane.github.io/axa-data-rh-demo/
 
 ## Contenu
 
-- **Landing page animée** — présentation et accès rapide.
-- **5 projets interactifs** — MyOnboarding, Talent Review, HR Data Quality Hub, HR Cockpit, Mobility Portal. Cliquez une carte pour voir la capture et la fiche technique.
-- **Pitch** — formats 30 s / pourquoi moi / messages clés.
-- **Questions / Réponses** — 14 questions classiques d'entretien de mission, en accordéon.
+- **Landing page animée** — identité OptimData Solutions et accès rapide.
+- **Profil** — expertise Power Platform &amp; Data RH (Power Apps, Dataverse, Power Automate, SharePoint, Power BI, gouvernance/ALM).
+- **Contexte** — le point de départ d'une équipe Data RH et l'apport de la plateforme.
+- **5 projets détaillés** — MyOnboarding, Talent Review, HR Data Quality Hub, HR Cockpit, Mobility Portal. Cliquez une carte pour le contexte, la solution, la capture, la fiche technique et les bénéfices.
 - **Dossier technique** — architecture, modèle de données, automatisation, gouvernance, démarche, objections.
 
 ## Technologies illustrées
@@ -21,30 +20,21 @@ Power Apps (Canvas &amp; piloté par modèle) · Microsoft Dataverse · Power Au
 
 ```
 axa-data-rh-demo/
-├── index.html     # Site complet, autonome (CSS, JS et visuels intégrés)
+├── index.html     # Site complet, autonome (CSS, JS, logo et visuels intégrés)
 ├── README.md
-├── .nojekyll      # Sert le site tel quel (pas de traitement Jekyll)
 └── LICENSE
 ```
 
-> Le site est volontairement **mono-fichier** : `index.html` embarque les styles, les scripts et les images (base64). Aucune dépendance, aucun build — il s'ouvre aussi en local par double-clic.
+> Le site est volontairement **mono-fichier** : `index.html` embarque les styles, les scripts, le logo (SVG) et les images (base64). Aucune dépendance, aucun build — il s'ouvre aussi en local par double-clic.
 
-## Publier via GitHub Pages
+## Publier / mettre à jour via GitHub Pages
 
-1. Poussez ce dépôt sur GitHub.
-2. **Settings → Pages → Build and deployment → Source : _Deploy from a branch_**.
-3. Branche : `main`, dossier : `/ (root)`. Enregistrez.
-4. Le site est disponible sous une minute à l'URL indiquée plus haut.
+GitHub Pages est activé sur la branche `main`, dossier `/ (root)`. Tout commit sur `main` redéploie automatiquement le site en moins d'une minute.
 
-## Pousser en ligne de commande (alternative)
+Pour mettre à jour : modifiez `index.html`, puis re-téléversez-le via **Add file → Upload files**, ou en ligne de commande :
 
 ```bash
-git init
-git add .
-git commit -m "Démo Power Platform Data RH"
-git branch -M main
-git remote add origin https://github.com/<votre-utilisateur>/axa-data-rh-demo.git
-git push -u origin main
+git add . && git commit -m "Mise à jour" && git push
 ```
 
 ---
